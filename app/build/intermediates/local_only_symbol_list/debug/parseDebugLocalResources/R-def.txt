@@ -1,0 +1,31 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color black
+color primary
+color primary_dark
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id btnClearLogs
+id btnRegisterGeofence
+id btnRemoveGeofence
+id scrollLogs
+id tvGeofenceCoords
+id tvGeofenceId
+id tvGeofenceName
+id tvGeofenceRadius
+id tvGeofenceTitle
+id tvGeofenceTriggers
+id tvHeaderSubtitle
+id tvHeaderTitle
+id tvLogs
+id tvStatusBadge
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Base.Theme.MyApplication
+style Theme.Material3.DayNight.NoActionBar
+xml backup_rules
+xml data_extraction_rules
